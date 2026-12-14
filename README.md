@@ -1,5 +1,9 @@
 # dealerscope-csv-adapter
 
+[![CI](https://github.com/Rudra-C-Patel/dealerscope-csv-adapter/actions/workflows/ci.yml/badge.svg)](https://github.com/Rudra-C-Patel/dealerscope-csv-adapter/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.11%2B-blue)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 The universal CSV intake from [DealerScope](https://dealerscope.app)'s production backend, open-sourced.
 
 Dealerships export leads and service records from every DMS/CRM imaginable (Tekion, CDK, Reynolds & Reynolds, VinSolutions, DealerSocket, Elead, custom spreadsheets), and every export names its columns differently. This module takes any of those CSVs and returns normalized records:
@@ -30,6 +34,33 @@ records, csv_type, mapping = csv_adapter.adapt_csv(rows, headers)
 
 Set `NVIDIA_API_KEY` to enable the AI column mapping; without it the keyword fallback runs and nothing leaves the machine.
 
+## Example
+
+`examples/reynolds_leads.csv` is a small Reynolds/CDK-style export with compressed headers and the trailing blank row Excel leaves behind. Run it offline:
+
+```
+$ python examples/run_example.py
+--- result ---
+type: leads
+mapping: {
+  "name": "CustName",
+  "email": "EmailAddr",
+  "phone": "CellPhone",
+  "vehicle_interest": "Desired Vehicle",
+  "lead_source": "Lead Source Name",
+  "date": "Lead Created Date"
+}
+2 records from 3 rows
+  Maria Lopez  maria.lopez@example.com    2024 Lexus RX 350  Autotrader
+  James Chen   jchen@example.com          2025 Lexus NX 250  Website
+```
+
+The file type was detected, all six columns were mapped with no API key, and the blank row was dropped instead of becoming a ghost lead.
+
+## Stack
+
+Python 3.11+, `requests` (only for the optional NVIDIA NIM call), pytest. CI runs the tests and the example on Python 3.11, 3.12 and 3.13.
+
 ## Tests
 
 ```
@@ -38,6 +69,11 @@ python -m pytest tests -q
 ```
 
 13 tests, no network. The fixtures and several tests are ported from the production FastAPI suite so they run against the extracted module directly; two `csv_mapping` tests are verbatim from production.
+
+## Limitations
+
+- The keyword fallback matches whole header names, not substrings. A header like `Customer Email` that isn't in its list falls through unless the AI mapping or a manual pick in `csv_mapping` covers it.
+- There is no keyword list for lead status, so status comes from the AI mapping or a manual pick.
 
 ## Provenance
 
