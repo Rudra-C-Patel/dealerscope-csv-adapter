@@ -1,0 +1,21 @@
+Opp ID,Customer Full Name,Primary Email,Primary Phone,Desired Vehicle,Opportunity Status,Up Type,Source,Salesperson,Date In,Last Contact,Trade ACV,Front Gross
+880000,Alex Moreau,alex.moreau@example.com,(555) 100-1000,2025 Toyota RAV4,Lost,Internet,Cars.com,Sam Price,01/01/2026,02/04/2026,12000,1800
+880001,Bea Sato,bea.sato@example.com,(555) 101-1037,2024 Lexus RX 350,Active,Phone,AutoTrader,Lee Grant,02/04/2026,03/07/2026,12000,1850
+880002,Carl Wu,carl.wu@example.com,(555) 102-1074,2025 Honda CR-V,Sold,Fresh Up,Dealer Website,Ana Cruz,03/07/2026,04/10/2026,12000,1900
+880003,Dee Okafor,dee.okafor@example.com,(555) 103-1111,2023 Ford F-150,Dead - No Response,Internet,Walk-In,Sam Price,04/10/2026,05/13/2026,12000,1950
+880004,Eli Petrov,eli.petrov@example.com,(555) 104-1148,2025 Lexus NX 350h,Pending,Phone,CarGurus,Lee Grant,05/13/2026,06/16/2026,12000,2000
+880005,Fay Rossi,fay.rossi@example.com,(555) 105-1185,2025 Toyota RAV4,Lost,Fresh Up,Facebook,Ana Cruz,06/16/2026,07/19/2026,12000,2050
+880006,Gus Ortiz,gus.ortiz@example.com,(555) 106-1222,2024 Lexus RX 350,Active,Internet,Cars.com,Sam Price,07/19/2026,08/22/2026,12000,2100
+880007,Hana Kim,hana.kim@example.com,(555) 107-1259,2025 Honda CR-V,Sold,Phone,AutoTrader,Lee Grant,08/22/2026,09/25/2026,12000,2150
+880008,Ivan Shaw,ivan.shaw@example.com,(555) 108-1296,2023 Ford F-150,Dead - No Response,Fresh Up,Dealer Website,Ana Cruz,09/25/2026,01/01/2026,12000,2200
+880009,Jo Haddad,jo.haddad@example.com,(555) 109-1333,2025 Lexus NX 350h,Pending,Internet,Walk-In,Sam Price,01/01/2026,02/04/2026,12000,2250
+880010,Kai Nair,kai.nair@example.com,(555) 110-1370,2025 Toyota RAV4,Lost,Phone,CarGurus,Lee Grant,02/04/2026,03/07/2026,12000,2300
+880011,Lena Cole,lena.cole@example.com,(555) 111-1407,2024 Lexus RX 350,Active,Fresh Up,Facebook,Ana Cruz,03/07/2026,04/10/2026,12000,2350
+880012,Moe Novak,moe.novak@example.com,(555) 112-1444,2025 Honda CR-V,Sold,Internet,Cars.com,Sam Price,04/10/2026,05/13/2026,12000,2400
+880013,Nia Berg,nia.berg@example.com,(555) 113-1481,2023 Ford F-150,Dead - No Response,Phone,AutoTrader,Lee Grant,05/13/2026,06/16/2026,12000,2450
+880014,Omar Vega,omar.vega@example.com,(555) 114-1518,2025 Lexus NX 350h,Pending,Fresh Up,Dealer Website,Ana Cruz,06/16/2026,07/19/2026,12000,2500
+880015,Pia Ruiz,pia.ruiz@example.com,(555) 115-1555,2025 Toyota RAV4,Lost,Internet,Walk-In,Sam Price,07/19/2026,08/22/2026,12000,2550
+880016,Quin Ali,quin.ali@example.com,(555) 116-1592,2024 Lexus RX 350,Active,Phone,CarGurus,Lee Grant,08/22/2026,09/25/2026,12000,2600
+880017,Rae Ibsen,rae.ibsen@example.com,(555) 117-1629,2025 Honda CR-V,Sold,Fresh Up,Facebook,Ana Cruz,09/25/2026,01/01/2026,12000,2650
+880018,Sol Lund,sol.lund@example.com,(555) 118-1666,2023 Ford F-150,Dead - No Response,Internet,Cars.com,Sam Price,01/01/2026,02/04/2026,12000,2700
+880019,Tia Diaz,tia.diaz@example.com,(555) 119-1703,2025 Lexus NX 350h,Pending,Phone,AutoTrader,Lee Grant,02/04/2026,03/07/2026,12000,2750

@@ -2,10 +2,13 @@
 """
 Universal CSV Adapter
 Uses AI to automatically detect and map any CSV column format
-Supports Tekion, DealerSocket, CDK, Fullpath, and any custom format
+Supports CDK, Reynolds, Tekion, DealerSocket, VinSolutions, Elead,
+Dealertrack, PBS, Fullpath, and any custom format
 """
 import json, os, re
 import requests
+
+import header_match
 
 # Never hardcode credentials: the previous literal key was committed to git
 # and must be treated as compromised (rotate it in the NVIDIA dashboard).
@@ -78,8 +81,10 @@ Only respond with the JSON object, nothing else."""
             pass
     return {}
 
-def map_columns_manual(headers, csv_type):
-    """Fallback manual mapping using keyword matching"""
+def map_columns_manual(headers, csv_type, rows=None):
+    """Fallback mapping: exact header names first, then header_match keyword
+    scoring (words, abbreviations, exclusions, sample-value shapes) for any
+    field still missing. `rows` (optional) enables the shape checks."""
     mapping = {}
     headers_lower = {h.lower(): h for h in headers}
 
@@ -176,6 +181,23 @@ def map_columns_manual(headers, csv_type):
                 mapping["estimated_missed_revenue"] = headers_lower[key]
                 break
 
+    # Keyword pass for the fields the exact lists missed ("Customer Email",
+    # "Opportunity Stage", "SlsPrsn", ...). adapter field -> header_match field.
+    if csv_type == "leads":
+        fmap = {"name": "customer_name", "email": "email", "phone": "phone",
+                "vehicle_interest": "vehicle", "lead_source": "source", "date": "date",
+                "status": "status", "estimated_value": "value"}
+        dtype = "leads"
+    else:
+        fmap = {"customer_name": "customer_name", "vehicle": "vehicle", "advisor": "advisor",
+                "date": "date", "estimated_missed_revenue": "declined_value"}
+        dtype = "service"
+    missing = {hm: ours for ours, hm in fmap.items() if ours not in mapping}
+    if missing:
+        taken = set(mapping.values())
+        found = header_match.match_fields(list(headers), rows or [], dtype, list(missing), taken=taken)
+        for h, hm in found.items():
+            mapping[missing[hm]] = h
     return mapping
 
 def process_row(row, mapping, csv_type):
@@ -206,6 +228,10 @@ def process_row(row, mapping, csv_type):
             result["vehicle_interest"] = str(row[mapping["vehicle_interest"]]).strip()
         if mapping.get("lead_source") and mapping["lead_source"] in row:
             result["lead_source"] = str(row[mapping["lead_source"]]).strip()
+        if mapping.get("status") and mapping["status"] in row and str(row[mapping["status"]]).strip():
+            result["status"] = str(row[mapping["status"]]).strip().lower()
+        if mapping.get("date") and mapping["date"] in row and str(row[mapping["date"]]).strip():
+            result["timestamp"] = str(row[mapping["date"]]).strip()
         if mapping.get("estimated_value") and mapping["estimated_value"] in row:
             try:
                 val = str(row[mapping["estimated_value"]]).replace("$", "").replace(",", "").strip()
@@ -249,11 +275,19 @@ def adapt_csv(rows, headers, source="generic"):
 
     csv_type = detect_csv_type(headers)
     print(f"Detected CSV type: {csv_type}")
+    if csv_type == "leads":
+        # Split first/last name columns (Tekion, PBS, Reynolds): build
+        # "Customer Name", or every row would be dropped as nameless.
+        import csv_mapping
+        headers, rows, _merged = csv_mapping.merge_name_parts(
+            list(headers), rows, ["Customer Full Name", "Customer Name", "Name", "Full Name", "Customer",
+                                  "CustName", "Prospect Name", "Buyer Name", "Client Name", "Contact Name",
+                                  "Lead Name", "Applicant Name"])
 
     mapping = map_columns_with_ai(headers, csv_type)
     if not mapping or len(mapping) < 2:
         print("AI mapping failed, using manual mapping")
-        mapping = map_columns_manual(headers, csv_type)
+        mapping = map_columns_manual(headers, csv_type, rows)
 
     print(f"Column mapping: {mapping}")
 

@@ -126,6 +126,21 @@ def _rename(headers, rows, src, canon):
     return new_headers, new_rows
 
 
+def _name_part(headers, which):
+    """Word-level fallback for split names the exact list misses
+    ("CustFirstNm", "Applicant First Name"): the header has `which` and
+    "name" and is about the customer, not a salesperson or advisor."""
+    import header_match
+    for h in headers:
+        if h is None:
+            continue
+        ws = header_match.words(h)
+        if which in ws and "name" in ws and not any(
+                w in ws for w in ("salesperson", "sales", "rep", "advisor", "manager", "user", "dealer", "co")):
+            return h
+    return None
+
+
 def merge_name_parts(headers, rows, name_candidates):
     """Many CRM exports (VinSolutions, DealerSocket, Elead) split the name
     into first/last columns. Without a full-name column every lead used to
@@ -134,8 +149,8 @@ def merge_name_parts(headers, rows, name_candidates):
     norm = {_nk(h): h for h in headers if h is not None}
     if any(_nk(c) in norm for c in name_candidates):
         return headers, rows, None
-    first = next((norm[k] for k in norm if k in _FIRST), None)
-    last = next((norm[k] for k in norm if k in _LAST), None)
+    first = next((norm[k] for k in norm if k in _FIRST), None) or _name_part(headers, "first")
+    last = next((norm[k] for k in norm if k in _LAST), None) or _name_part(headers, "last")
     if not first and not last:
         return headers, rows, None
     new_rows = []
@@ -185,6 +200,8 @@ def _norm_val(v):
         v = ", ".join(str(x) for x in v)
     s = str(v if v is not None else "").strip().lower()
     num = re.sub(r"[$,\s]", "", s)
+    if re.fullmatch(r"\(-?\d+(\.\d+)?\)", num):      # accounting negative "(500)"
+        num = "-" + num.strip("()-")
     if re.fullmatch(r"-?\d+(\.\d+)?", num):
         f = float(num)
         return str(int(f)) if f == int(f) else str(f)
@@ -213,6 +230,9 @@ def current_picks(dtype, headers, rows, mapper, applied):
             for r, m in zip(sample, mapped):
                 rv, mv = _norm_val(r.get(h)), _norm_val(m.get(out_key))
                 if not rv or not mv:
+                    continue
+                # "N/A" in a money column becomes the default value: not a miss.
+                if re.fullmatch(r"-?\d+(\.\d+)?", mv) and not re.search(r"\d", rv):
                     continue
                 if rv == mv:
                     hits += 1

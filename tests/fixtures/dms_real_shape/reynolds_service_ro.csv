@@ -1,0 +1,21 @@
+RONo,OpenDt,CustNm,HomePh,EMailAddr,VehYr,VehMk,VehMdl,OdomIn,SvcAdv,TotSale,DeclOps,DeclAmt
+78000,01/01/2026,Alex Moreau,(555) 100-1000,alex.moreau@example.com,2025,Toyota,RAV4,22000,Sam Price,210.00,Front brake pads - $389,389
+78001,02/04/2026,Bea Sato,(555) 101-1037,bea.sato@example.com,2024,Lexus,RX 350,22900,Lee Grant,229.00,"Cabin air filter $79, Wiper blades $45",124
+78002,03/07/2026,Carl Wu,(555) 102-1074,carl.wu@example.com,2025,Honda,CR-V,23800,Ana Cruz,248.00,,
+78003,04/10/2026,Dee Okafor,(555) 103-1111,dee.okafor@example.com,2023,Ford,F-150,24700,Sam Price,267.00,"Coolant flush - $2,450",2450
+78004,05/13/2026,Eli Petrov,(555) 104-1148,eli.petrov@example.com,2025,Lexus,NX 350h,25600,Lee Grant,286.00,Tire rotation,35
+78005,06/16/2026,Fay Rossi,(555) 105-1185,fay.rossi@example.com,2025,Toyota,RAV4,26500,Ana Cruz,305.00,Front brake pads - $389,389
+78006,07/19/2026,Gus Ortiz,(555) 106-1222,gus.ortiz@example.com,2024,Lexus,RX 350,27400,Sam Price,324.00,"Cabin air filter $79, Wiper blades $45",124
+78007,08/22/2026,Hana Kim,(555) 107-1259,hana.kim@example.com,2025,Honda,CR-V,28300,Lee Grant,343.00,,
+78008,09/25/2026,Ivan Shaw,(555) 108-1296,ivan.shaw@example.com,2023,Ford,F-150,29200,Ana Cruz,362.00,"Coolant flush - $2,450",2450
+78009,01/01/2026,Jo Haddad,(555) 109-1333,jo.haddad@example.com,2025,Lexus,NX 350h,30100,Sam Price,381.00,Tire rotation,35
+78010,02/04/2026,Kai Nair,(555) 110-1370,kai.nair@example.com,2025,Toyota,RAV4,31000,Lee Grant,400.00,Front brake pads - $389,389
+78011,03/07/2026,Lena Cole,(555) 111-1407,lena.cole@example.com,2024,Lexus,RX 350,31900,Ana Cruz,419.00,"Cabin air filter $79, Wiper blades $45",124
+78012,04/10/2026,Moe Novak,(555) 112-1444,moe.novak@example.com,2025,Honda,CR-V,32800,Sam Price,438.00,,
+78013,05/13/2026,Nia Berg,(555) 113-1481,nia.berg@example.com,2023,Ford,F-150,33700,Lee Grant,457.00,"Coolant flush - $2,450",2450
+78014,06/16/2026,Omar Vega,(555) 114-1518,omar.vega@example.com,2025,Lexus,NX 350h,34600,Ana Cruz,476.00,Tire rotation,35
+78015,07/19/2026,Pia Ruiz,(555) 115-1555,pia.ruiz@example.com,2025,Toyota,RAV4,35500,Sam Price,495.00,Front brake pads - $389,389
+78016,08/22/2026,Quin Ali,(555) 116-1592,quin.ali@example.com,2024,Lexus,RX 350,36400,Lee Grant,514.00,"Cabin air filter $79, Wiper blades $45",124
+78017,09/25/2026,Rae Ibsen,(555) 117-1629,rae.ibsen@example.com,2025,Honda,CR-V,37300,Ana Cruz,533.00,,
+78018,01/01/2026,Sol Lund,(555) 118-1666,sol.lund@example.com,2023,Ford,F-150,38200,Sam Price,552.00,"Coolant flush - $2,450",2450
+78019,02/04/2026,Tia Diaz,(555) 119-1703,tia.diaz@example.com,2025,Lexus,NX 350h,39100,Lee Grant,571.00,Tire rotation,35

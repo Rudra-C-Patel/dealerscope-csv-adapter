@@ -1,0 +1,21 @@
+RO #,RO Open Date,Customer,Phone,E-mail,Year/Make/Model,Odometer,Service Writer,RO Total,Declined Recommendations,Declined Total
+5100,2026-01-01,Alex Moreau,(555) 100-1000,alex.moreau@example.com,2025 Toyota RAV4,15000 mi,Sam Price,$150.00,Front brake pads - $389,$389.00
+5101,2026-02-04,Bea Sato,(555) 101-1037,bea.sato@example.com,2024 Lexus RX 350,16300 mi,Lee Grant,$181.00,"Cabin air filter $79, Wiper blades $45",$124.00
+5102,2026-03-07,Carl Wu,(555) 102-1074,carl.wu@example.com,2025 Honda CR-V,17600 mi,Ana Cruz,$212.00,,
+5103,2026-04-10,Dee Okafor,(555) 103-1111,dee.okafor@example.com,2023 Ford F-150,18900 mi,Sam Price,$243.00,"Coolant flush - $2,450","$2,450.00"
+5104,2026-05-13,Eli Petrov,(555) 104-1148,eli.petrov@example.com,2025 Lexus NX 350h,20200 mi,Lee Grant,$274.00,Tire rotation,$35.00
+5105,2026-06-16,Fay Rossi,(555) 105-1185,fay.rossi@example.com,2025 Toyota RAV4,21500 mi,Ana Cruz,$305.00,Front brake pads - $389,$389.00
+5106,2026-07-19,Gus Ortiz,(555) 106-1222,gus.ortiz@example.com,2024 Lexus RX 350,22800 mi,Sam Price,$336.00,"Cabin air filter $79, Wiper blades $45",$124.00
+5107,2026-08-22,Hana Kim,(555) 107-1259,hana.kim@example.com,2025 Honda CR-V,24100 mi,Lee Grant,$367.00,,
+5108,2026-09-25,Ivan Shaw,(555) 108-1296,ivan.shaw@example.com,2023 Ford F-150,25400 mi,Ana Cruz,$398.00,"Coolant flush - $2,450","$2,450.00"
+5109,2026-01-01,Jo Haddad,(555) 109-1333,jo.haddad@example.com,2025 Lexus NX 350h,26700 mi,Sam Price,$429.00,Tire rotation,$35.00
+5110,2026-02-04,Kai Nair,(555) 110-1370,kai.nair@example.com,2025 Toyota RAV4,28000 mi,Lee Grant,$460.00,Front brake pads - $389,$389.00
+5111,2026-03-07,Lena Cole,(555) 111-1407,lena.cole@example.com,2024 Lexus RX 350,29300 mi,Ana Cruz,$491.00,"Cabin air filter $79, Wiper blades $45",$124.00
+5112,2026-04-10,Moe Novak,(555) 112-1444,moe.novak@example.com,2025 Honda CR-V,30600 mi,Sam Price,$522.00,,
+5113,2026-05-13,Nia Berg,(555) 113-1481,nia.berg@example.com,2023 Ford F-150,31900 mi,Lee Grant,$553.00,"Coolant flush - $2,450","$2,450.00"
+5114,2026-06-16,Omar Vega,(555) 114-1518,omar.vega@example.com,2025 Lexus NX 350h,33200 mi,Ana Cruz,$584.00,Tire rotation,$35.00
+5115,2026-07-19,Pia Ruiz,(555) 115-1555,pia.ruiz@example.com,2025 Toyota RAV4,34500 mi,Sam Price,$615.00,Front brake pads - $389,$389.00
+5116,2026-08-22,Quin Ali,(555) 116-1592,quin.ali@example.com,2024 Lexus RX 350,35800 mi,Lee Grant,$646.00,"Cabin air filter $79, Wiper blades $45",$124.00
+5117,2026-09-25,Rae Ibsen,(555) 117-1629,rae.ibsen@example.com,2025 Honda CR-V,37100 mi,Ana Cruz,$677.00,,
+5118,2026-01-01,Sol Lund,(555) 118-1666,sol.lund@example.com,2023 Ford F-150,38400 mi,Sam Price,$708.00,"Coolant flush - $2,450","$2,450.00"
+5119,2026-02-04,Tia Diaz,(555) 119-1703,tia.diaz@example.com,2025 Lexus NX 350h,39700 mi,Lee Grant,$739.00,Tire rotation,$35.00
