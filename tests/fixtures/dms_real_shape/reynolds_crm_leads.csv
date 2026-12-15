@@ -1,0 +1,21 @@
+CustFirstNm,CustLastNm,EmailAddr,CellPh,VehOfInt,LeadStat,LeadSrc,SlsPrsn,CreateDt,LastCntctDt,EstAmt
+Alex,Moreau,alex.moreau@example.com,(555) 100-1000,2025 Toyota RAV4,LOST,Cars.com,Sam Price,01/01/2026,03/07/2026,30000
+Bea,Sato,bea.sato@example.com,(555) 101-1037,2024 Lexus RX 350,ACTIVE,AutoTrader,Lee Grant,02/04/2026,04/10/2026,30700
+Carl,Wu,carl.wu@example.com,(555) 102-1074,2025 Honda CR-V,SOLD,Dealer Website,Ana Cruz,03/07/2026,05/13/2026,31400
+Dee,Okafor,dee.okafor@example.com,(555) 103-1111,2023 Ford F-150,LOST,Walk-In,Sam Price,04/10/2026,06/16/2026,32100
+Eli,Petrov,eli.petrov@example.com,(555) 104-1148,2025 Lexus NX 350h,DEAD,CarGurus,Lee Grant,05/13/2026,07/19/2026,32800
+Fay,Rossi,fay.rossi@example.com,(555) 105-1185,2025 Toyota RAV4,LOST,Facebook,Ana Cruz,06/16/2026,08/22/2026,33500
+Gus,Ortiz,gus.ortiz@example.com,(555) 106-1222,2024 Lexus RX 350,ACTIVE,Cars.com,Sam Price,07/19/2026,09/25/2026,34200
+Hana,Kim,hana.kim@example.com,(555) 107-1259,2025 Honda CR-V,SOLD,AutoTrader,Lee Grant,08/22/2026,01/01/2026,34900
+Ivan,Shaw,ivan.shaw@example.com,(555) 108-1296,2023 Ford F-150,LOST,Dealer Website,Ana Cruz,09/25/2026,02/04/2026,35600
+Jo,Haddad,jo.haddad@example.com,(555) 109-1333,2025 Lexus NX 350h,DEAD,Walk-In,Sam Price,01/01/2026,03/07/2026,36300
+Kai,Nair,kai.nair@example.com,(555) 110-1370,2025 Toyota RAV4,LOST,CarGurus,Lee Grant,02/04/2026,04/10/2026,37000
+Lena,Cole,lena.cole@example.com,(555) 111-1407,2024 Lexus RX 350,ACTIVE,Facebook,Ana Cruz,03/07/2026,05/13/2026,37700
+Moe,Novak,moe.novak@example.com,(555) 112-1444,2025 Honda CR-V,SOLD,Cars.com,Sam Price,04/10/2026,06/16/2026,38400
+Nia,Berg,nia.berg@example.com,(555) 113-1481,2023 Ford F-150,LOST,AutoTrader,Lee Grant,05/13/2026,07/19/2026,39100
+Omar,Vega,omar.vega@example.com,(555) 114-1518,2025 Lexus NX 350h,DEAD,Dealer Website,Ana Cruz,06/16/2026,08/22/2026,39800
+Pia,Ruiz,pia.ruiz@example.com,(555) 115-1555,2025 Toyota RAV4,LOST,Walk-In,Sam Price,07/19/2026,09/25/2026,40500
+Quin,Ali,quin.ali@example.com,(555) 116-1592,2024 Lexus RX 350,ACTIVE,CarGurus,Lee Grant,08/22/2026,01/01/2026,41200
+Rae,Ibsen,rae.ibsen@example.com,(555) 117-1629,2025 Honda CR-V,SOLD,Facebook,Ana Cruz,09/25/2026,02/04/2026,41900
+Sol,Lund,sol.lund@example.com,(555) 118-1666,2023 Ford F-150,LOST,Cars.com,Sam Price,01/01/2026,03/07/2026,42600
+Tia,Diaz,tia.diaz@example.com,(555) 119-1703,2025 Lexus NX 350h,DEAD,AutoTrader,Lee Grant,02/04/2026,04/10/2026,43300

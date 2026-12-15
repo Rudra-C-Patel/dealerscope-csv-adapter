@@ -61,11 +61,20 @@ def test_leads_import_all_rows():
     assert {r["name"] for r in records} == {"Sarah Chen", "Mike Ross", "Dana White"}
 
 
-def test_unmapped_deal_value_keeps_the_default_assumption():
-    """The generic adapter's keyword path maps identity/contact columns but
-    not deal value (the app's own mapper owns that), so a record keeps the
-    $2,000 default assumption rather than inventing a number."""
+def test_deal_value_column_is_mapped_by_keyword():
+    """Since header_match, a "Deal Value" column feeds estimated_value, so a
+    record carries the dealer's own number instead of the default."""
     records, _, mapping = adapt(LEADS_CSV)
+    assert mapping.get("estimated_value") == "Deal Value"
+    assert sorted(r["estimated_value"] for r in records) == [39000, 42000, 68000]
+
+
+def test_no_value_column_keeps_the_default_assumption():
+    """No value column at all: the $2,000 default assumption stays, never an
+    invented number."""
+    text = "\n".join(",".join(c for i, c in enumerate(line.split(",")) if i != 4)
+                     for line in LEADS_CSV.strip().split("\n")) + "\n"
+    records, _, mapping = adapt(text)
     assert "estimated_value" not in mapping
     assert all(r["estimated_value"] == 2000 for r in records)
 

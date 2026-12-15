@@ -1,0 +1,21 @@
+Customer ID,Contact Name,Cell Phone,Email,Sought Vehicle,Event Status,Event Source,Sales Rep,Created On,Last Contacted On,Est. Vehicle Price
+70000,Alex Moreau,(555) 100-1000,alex.moreau@example.com,2025 Toyota RAV4 XLE,Lost,Cars.com,Sam Price,01/01/2026,06/16/2026,31000.00
+70001,Bea Sato,(555) 101-1037,bea.sato@example.com,2024 Lexus RX 350 Premium,Bad Lead,AutoTrader,Lee Grant,02/04/2026,07/19/2026,31911.00
+70002,Carl Wu,(555) 102-1074,carl.wu@example.com,2025 Honda CR-V EX-L,Active,Dealer Website,Ana Cruz,03/07/2026,08/22/2026,32822.00
+70003,Dee Okafor,(555) 103-1111,dee.okafor@example.com,2023 Ford F-150 XLT,Sold,Walk-In,Sam Price,04/10/2026,09/25/2026,33733.00
+70004,Eli Petrov,(555) 104-1148,eli.petrov@example.com,2025 Lexus NX 350h Luxury,Dead,CarGurus,Lee Grant,05/13/2026,01/01/2026,34644.00
+70005,Fay Rossi,(555) 105-1185,fay.rossi@example.com,2025 Toyota RAV4 XLE,Lost,Facebook,Ana Cruz,06/16/2026,02/04/2026,35555.00
+70006,Gus Ortiz,(555) 106-1222,gus.ortiz@example.com,2024 Lexus RX 350 Premium,Bad Lead,Cars.com,Sam Price,07/19/2026,03/07/2026,36466.00
+70007,Hana Kim,(555) 107-1259,hana.kim@example.com,2025 Honda CR-V EX-L,Active,AutoTrader,Lee Grant,08/22/2026,04/10/2026,37377.00
+70008,Ivan Shaw,(555) 108-1296,ivan.shaw@example.com,2023 Ford F-150 XLT,Sold,Dealer Website,Ana Cruz,09/25/2026,05/13/2026,38288.00
+70009,Jo Haddad,(555) 109-1333,jo.haddad@example.com,2025 Lexus NX 350h Luxury,Dead,Walk-In,Sam Price,01/01/2026,06/16/2026,39199.00
+70010,Kai Nair,(555) 110-1370,kai.nair@example.com,2025 Toyota RAV4 XLE,Lost,CarGurus,Lee Grant,02/04/2026,07/19/2026,40110.00
+70011,Lena Cole,(555) 111-1407,lena.cole@example.com,2024 Lexus RX 350 Premium,Bad Lead,Facebook,Ana Cruz,03/07/2026,08/22/2026,41021.00
+70012,Moe Novak,(555) 112-1444,moe.novak@example.com,2025 Honda CR-V EX-L,Active,Cars.com,Sam Price,04/10/2026,09/25/2026,41932.00
+70013,Nia Berg,(555) 113-1481,nia.berg@example.com,2023 Ford F-150 XLT,Sold,AutoTrader,Lee Grant,05/13/2026,01/01/2026,42843.00
+70014,Omar Vega,(555) 114-1518,omar.vega@example.com,2025 Lexus NX 350h Luxury,Dead,Dealer Website,Ana Cruz,06/16/2026,02/04/2026,43754.00
+70015,Pia Ruiz,(555) 115-1555,pia.ruiz@example.com,2025 Toyota RAV4 XLE,Lost,Walk-In,Sam Price,07/19/2026,03/07/2026,44665.00
+70016,Quin Ali,(555) 116-1592,quin.ali@example.com,2024 Lexus RX 350 Premium,Bad Lead,CarGurus,Lee Grant,08/22/2026,04/10/2026,45576.00
+70017,Rae Ibsen,(555) 117-1629,rae.ibsen@example.com,2025 Honda CR-V EX-L,Active,Facebook,Ana Cruz,09/25/2026,05/13/2026,46487.00
+70018,Sol Lund,(555) 118-1666,sol.lund@example.com,2023 Ford F-150 XLT,Sold,Cars.com,Sam Price,01/01/2026,06/16/2026,47398.00
+70019,Tia Diaz,(555) 119-1703,tia.diaz@example.com,2025 Lexus NX 350h Luxury,Dead,AutoTrader,Lee Grant,02/04/2026,07/19/2026,48309.00

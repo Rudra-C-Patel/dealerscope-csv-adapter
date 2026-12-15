@@ -6,9 +6,10 @@
 
 The universal CSV intake from [DealerScope](https://dealerscope.app)'s production backend, open-sourced.
 
-Dealerships export leads and service records from every DMS/CRM imaginable (Tekion, CDK, Reynolds & Reynolds, VinSolutions, DealerSocket, Elead, custom spreadsheets), and every export names its columns differently. This module takes any of those CSVs and returns normalized records:
+Dealerships export leads and service records from every DMS/CRM imaginable (CDK, Reynolds & Reynolds, Tekion, DealerSocket, VinSolutions, Elead, Dealertrack, PBS, custom spreadsheets), and every export names its columns differently. This module takes any of those CSVs and returns normalized records:
 
 - **`csv_adapter.py`** detects whether a file is leads or service records, maps its columns to one schema, and converts each row. Column mapping tries an LLM first (optional, via `NVIDIA_API_KEY`) and falls back to a deterministic keyword matcher when there's no key or the model fails, so it always works offline.
+- **`header_match.py`** is the deterministic keyword matcher. It reads a header as words: CamelCase and compressed DMS abbreviations are split and expanded (`CustFirstNm` -> customer first name, `LastCntctDt` -> last contact date, `SlsPrsn` -> salesperson), each field has keyword rules and exclusion words (`Email Opt Out` is not an email column, `Trade ACV` is not the deal value), and typed fields must match their sample values (an email column holds `@`, a phone column 7+ digits, a date column dates). Exact header names still win; keywords only fill the fields left missing. Pure Python, no dependencies.
 - **`csv_mapping.py`** is the manual-override layer the upload preview uses: a dealer's column picks are applied as renames onto the canonical headers, split first/last name columns are merged into one `Customer Name`, and bad mapping input is ignored instead of erroring.
 
 ## Why it's structured this way
@@ -68,12 +69,7 @@ pip install -r requirements.txt
 python -m pytest tests -q
 ```
 
-13 tests, no network. The fixtures and several tests are ported from the production FastAPI suite so they run against the extracted module directly; two `csv_mapping` tests are verbatim from production.
-
-## Limitations
-
-- The keyword fallback matches whole header names, not substrings. A header like `Customer Email` that isn't in its list falls through unless the AI mapping or a manual pick in `csv_mapping` covers it.
-- There is no keyword list for lead status, so status comes from the AI mapping or a manual pick.
+30 tests, no network. `tests/fixtures/dms_real_shape` has one synthetic export per vendor (CDK, Reynolds, Tekion, DealerSocket, VinSolutions, Elead, Dealertrack, PBS; invented people, header styles modelled on each vendor's reports, not captured vendor files); every one imports all 20 rows with name, email, phone, vehicle and status filled. Before `header_match`, 7 of those 13 files imported zero records. Split Year / Make / Model columns are composed into one vehicle by the production mapper, not by this standalone adapter. The fixtures and several tests are ported from the production FastAPI suite so they run against the extracted module directly; two `csv_mapping` tests are verbatim from production.
 
 ## Provenance
 

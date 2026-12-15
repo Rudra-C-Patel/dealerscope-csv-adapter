@@ -1,0 +1,21 @@
+Lead ID,Customer,Email Address,Cell Phone,Day Phone,Vehicle Sought,Lead Status Type,Lead Source,Sales Rep 1,Lead Created,Last Attempted Contact,Vehicle Price
+5500000,"Moreau, Alex",alex.moreau@example.com,(555) 100-1000,,2025 Toyota RAV4,Lost,Cars.com,Sam Price,1/1/2026 1:00 PM,3/7/2026 3:14 PM,$29000
+5500001,"Sato, Bea",bea.sato@example.com,(555) 101-1037,,2024 Lexus RX 350,Active,AutoTrader,Lee Grant,2/4/2026 2:07 PM,4/10/2026 4:21 PM,$30200
+5500002,"Wu, Carl",carl.wu@example.com,(555) 102-1074,,2025 Honda CR-V,Sold,Dealer Website,Ana Cruz,3/7/2026 3:14 PM,5/13/2026 5:28 PM,$31400
+5500003,"Okafor, Dee",dee.okafor@example.com,(555) 103-1111,,2023 Ford F-150,Bad,Walk-In,Sam Price,4/10/2026 4:21 PM,6/16/2026 6:35 PM,$32600
+5500004,"Petrov, Eli",eli.petrov@example.com,(555) 104-1148,,2025 Lexus NX 350h,Lost,CarGurus,Lee Grant,5/13/2026 5:28 PM,7/19/2026 7:42 PM,$33800
+5500005,"Rossi, Fay",fay.rossi@example.com,(555) 105-1185,,2025 Toyota RAV4,Lost,Facebook,Ana Cruz,6/16/2026 6:35 PM,8/22/2026 8:49 PM,$35000
+5500006,"Ortiz, Gus",gus.ortiz@example.com,(555) 106-1222,,2024 Lexus RX 350,Active,Cars.com,Sam Price,7/19/2026 7:42 PM,9/25/2026 9:56 PM,$36200
+5500007,"Kim, Hana",hana.kim@example.com,(555) 107-1259,,2025 Honda CR-V,Sold,AutoTrader,Lee Grant,8/22/2026 8:49 PM,1/1/2026 10:03 PM,$37400
+5500008,"Shaw, Ivan",ivan.shaw@example.com,(555) 108-1296,,2023 Ford F-150,Bad,Dealer Website,Ana Cruz,9/25/2026 9:56 PM,2/4/2026 11:10 PM,$38600
+5500009,"Haddad, Jo",jo.haddad@example.com,(555) 109-1333,,2025 Lexus NX 350h,Lost,Walk-In,Sam Price,1/1/2026 10:03 PM,3/7/2026 1:17 PM,$39800
+5500010,"Nair, Kai",kai.nair@example.com,(555) 110-1370,,2025 Toyota RAV4,Lost,CarGurus,Lee Grant,2/4/2026 11:10 PM,4/10/2026 2:24 PM,$41000
+5500011,"Cole, Lena",lena.cole@example.com,(555) 111-1407,,2024 Lexus RX 350,Active,Facebook,Ana Cruz,3/7/2026 1:17 PM,5/13/2026 3:31 PM,$42200
+5500012,"Novak, Moe",moe.novak@example.com,(555) 112-1444,,2025 Honda CR-V,Sold,Cars.com,Sam Price,4/10/2026 2:24 PM,6/16/2026 4:38 PM,$43400
+5500013,"Berg, Nia",nia.berg@example.com,(555) 113-1481,,2023 Ford F-150,Bad,AutoTrader,Lee Grant,5/13/2026 3:31 PM,7/19/2026 5:45 PM,$44600
+5500014,"Vega, Omar",omar.vega@example.com,(555) 114-1518,,2025 Lexus NX 350h,Lost,Dealer Website,Ana Cruz,6/16/2026 4:38 PM,8/22/2026 6:52 PM,$45800
+5500015,"Ruiz, Pia",pia.ruiz@example.com,(555) 115-1555,,2025 Toyota RAV4,Lost,Walk-In,Sam Price,7/19/2026 5:45 PM,9/25/2026 7:59 PM,$47000
+5500016,"Ali, Quin",quin.ali@example.com,(555) 116-1592,,2024 Lexus RX 350,Active,CarGurus,Lee Grant,8/22/2026 6:52 PM,1/1/2026 8:06 PM,$48200
+5500017,"Ibsen, Rae",rae.ibsen@example.com,(555) 117-1629,,2025 Honda CR-V,Sold,Facebook,Ana Cruz,9/25/2026 7:59 PM,2/4/2026 9:13 PM,$49400
+5500018,"Lund, Sol",sol.lund@example.com,(555) 118-1666,,2023 Ford F-150,Bad,Cars.com,Sam Price,1/1/2026 8:06 PM,3/7/2026 10:20 PM,$50600
+5500019,"Diaz, Tia",tia.diaz@example.com,(555) 119-1703,,2025 Lexus NX 350h,Lost,AutoTrader,Lee Grant,2/4/2026 9:13 PM,4/10/2026 11:27 PM,$51800
