@@ -123,12 +123,15 @@ LEAD_RULES = {
                 "not": ("email", "phone", "opt", "marital", "credit", "employment", "date", "reason",
                         "residence", "housing", "appointment", "appt", "finance", "title", "id"),
                 "bonus": (("lead", 0.1), ("opportunity", 0.1), ("prospect", 0.1), ("event", 0.05))}],
-    "value": [{"need": [("price", "value", "gross", "msrp", "amount", "estimated")],
+    "value": [{"need": [("price", "value", "gross", "profit", "msrp", "amount", "estimated")],
                "not": ("trade", "acv", "payoff", "down", "payment", "monthly", "rebate", "credit", "income",
                        "deposit", "requested", "tax", "fee", "fees", "discount", "cost", "allowance",
                        "residual", "date", "lien"),
                "shape": "money",
-               "bonus": (("price", 0.2), ("sale", 0.1), ("value", 0.1), ("estimated", 0.05))}],
+               # Gross/profit is the lead's value when the export has it, so it
+               # outranks any price column.
+               "bonus": (("gross", 0.4), ("profit", 0.4), ("price", 0.2), ("sale", 0.1), ("value", 0.1),
+                         ("estimated", 0.05))}],
     "salesperson": [{"need": [("salesperson", "consultant", "rep", "associate", "assigned", "agent", "bdc")],
                      "not": ("customer", "manager", "source", "email", "phone", "id", "number", "date", "code"),
                      "bonus": (("salesperson", 0.2), ("sales", 0.1), ("1", 0.05))}],
